@@ -1,0 +1,4 @@
+Generative AI creates new content.
+LLM means Large Language Model.
+RAG stands for Retrieval Augmented Generation.
+LangChain helps developers build LLM applications.

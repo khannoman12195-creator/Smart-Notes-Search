@@ -1,0 +1,3 @@
+Python interviews include questions about functions.
+Learn lists, dictionaries, loops and classes.
+Prepare coding questions and problem solving.

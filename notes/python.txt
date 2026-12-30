@@ -1,0 +1,4 @@
+Python is a programming language.
+Python supports functions, loops, classes and dictionaries.
+Functions help us reuse code.
+Python is useful for automation and development.

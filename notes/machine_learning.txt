@@ -1,0 +1,4 @@
+Machine Learning is a branch of Artificial Intelligence.
+It uses data to train models.
+Supervised learning uses labelled data.
+Unsupervised learning finds hidden patterns.
