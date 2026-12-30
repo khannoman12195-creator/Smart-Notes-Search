@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Notes Search 🔍
 
 A Python-based smart note searching system that searches multiple text files and ranks them based on relevance using TF-IDF and Cosine Similarity.
@@ -79,3 +80,6 @@ Enter your search (or exit): Python functions
 ## Author
 
 Khan Noman
+=======
+# Smart-Notes-Search
+>>>>>>> e84a3a9cc516de61d3f43ce2edc7515d0da170b2
